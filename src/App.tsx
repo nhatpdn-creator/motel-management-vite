@@ -1,14 +1,4 @@
-
-import './App.css'
-import LoginPage from './app/auth/login/page'
-
-function App() {
-
-  return (
-    <>
-    <LoginPage />
-    </>
-  )
+const App = () => {
+  
 }
-
-export default App
+export default App;
